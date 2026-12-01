@@ -1,0 +1,6 @@
+/ossfs-go
+*.test
+*.out
+/dist/
+/tmp/
+.DS_Store
